@@ -32,6 +32,8 @@ The default expected llama.cpp server path is `vendor/llama.cpp-bin/llama-b10549
 
 ## Colab/Linux adaptation
 
+The [Colab notebook](embedding-comparison-colab.ipynb) collects the Linux setup, inference, and analysis in one place.
+
 Compile llama.cpp in the Colab session, then pass the generated server path to the experiment script:
 
 ```bash
