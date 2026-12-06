@@ -1,0 +1,21 @@
+model_id,model_label,response_a,response_b,topic_a,topic_b,pair_type,cosine_distance
+embeddinggemma-300m-bf16,EmbeddingGemma 300M BF16,q1,q2,python_iteration,python_iteration,same_topic,0.157931278
+embeddinggemma-300m-bf16,EmbeddingGemma 300M BF16,q1,q3,python_iteration,photosynthesis,different_topic,0.447353729
+embeddinggemma-300m-bf16,EmbeddingGemma 300M BF16,q1,q4,python_iteration,photosynthesis,different_topic,0.465930308
+embeddinggemma-300m-bf16,EmbeddingGemma 300M BF16,q1,q5,python_iteration,european_history,different_topic,0.463602489
+embeddinggemma-300m-bf16,EmbeddingGemma 300M BF16,q2,q3,python_iteration,photosynthesis,different_topic,0.437086485
+embeddinggemma-300m-bf16,EmbeddingGemma 300M BF16,q2,q4,python_iteration,photosynthesis,different_topic,0.438420173
+embeddinggemma-300m-bf16,EmbeddingGemma 300M BF16,q2,q5,python_iteration,european_history,different_topic,0.457012445
+embeddinggemma-300m-bf16,EmbeddingGemma 300M BF16,q3,q4,photosynthesis,photosynthesis,same_topic,0.091733265
+embeddinggemma-300m-bf16,EmbeddingGemma 300M BF16,q3,q5,photosynthesis,european_history,different_topic,0.485944907
+embeddinggemma-300m-bf16,EmbeddingGemma 300M BF16,q4,q5,photosynthesis,european_history,different_topic,0.497915137
+bge-small-en-v1.5-f16,BGE-small-en-v1.5 F16,q1,q2,python_iteration,python_iteration,same_topic,0.186854261
+bge-small-en-v1.5-f16,BGE-small-en-v1.5 F16,q1,q3,python_iteration,photosynthesis,different_topic,0.52138377
+bge-small-en-v1.5-f16,BGE-small-en-v1.5 F16,q1,q4,python_iteration,photosynthesis,different_topic,0.509721351
+bge-small-en-v1.5-f16,BGE-small-en-v1.5 F16,q1,q5,python_iteration,european_history,different_topic,0.600064053
+bge-small-en-v1.5-f16,BGE-small-en-v1.5 F16,q2,q3,python_iteration,photosynthesis,different_topic,0.521214236
+bge-small-en-v1.5-f16,BGE-small-en-v1.5 F16,q2,q4,python_iteration,photosynthesis,different_topic,0.508249777
+bge-small-en-v1.5-f16,BGE-small-en-v1.5 F16,q2,q5,python_iteration,european_history,different_topic,0.552829976
+bge-small-en-v1.5-f16,BGE-small-en-v1.5 F16,q3,q4,photosynthesis,photosynthesis,same_topic,0.099800835
+bge-small-en-v1.5-f16,BGE-small-en-v1.5 F16,q3,q5,photosynthesis,european_history,different_topic,0.536796028
+bge-small-en-v1.5-f16,BGE-small-en-v1.5 F16,q4,q5,photosynthesis,european_history,different_topic,0.558788127

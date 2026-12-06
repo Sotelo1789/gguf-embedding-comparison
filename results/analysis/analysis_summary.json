@@ -1,0 +1,65 @@
+{
+  "metric_definitions": {
+    "cosine_distance": "1 - cosine similarity after L2 normalization",
+    "same_topic_pairs": [
+      "q1-q2",
+      "q3-q4"
+    ],
+    "different_topic_pairs": 8,
+    "pairwise_auc": "Probability that a randomly selected different-topic pair has a larger distance than a randomly selected same-topic pair; ties count as 0.5.",
+    "relative_separation_gap": "(different-topic mean - same-topic mean) / different-topic mean",
+    "standardized_separation_gap": "Mean gap divided by the sample standard deviation of all ten pairwise distances.",
+    "exact_randomization_p": "One-sided exact label-randomization p-value over all 15 partitions into two pairs and one singleton."
+  },
+  "metrics": [
+    {
+      "model_id": "embeddinggemma-300m-bf16",
+      "model_label": "EmbeddingGemma 300M BF16",
+      "dimensions": 768,
+      "all_pair_mean": 0.394293022,
+      "all_pair_std": 0.144148937,
+      "all_pair_min": 0.091733265,
+      "all_pair_median": 0.452183087,
+      "all_pair_max": 0.497915137,
+      "same_topic_mean": 0.124832272,
+      "same_topic_median": 0.124832272,
+      "different_topic_mean": 0.461658209,
+      "different_topic_median": 0.460307467,
+      "raw_separation_gap": 0.336825937,
+      "relative_separation_gap": 0.729600234,
+      "standardized_separation_gap": 2.336652245,
+      "pairwise_auc": 1.0,
+      "nearest_partner_correct": 4,
+      "nearest_partner_total": 4,
+      "nearest_partner_accuracy": 1.0,
+      "exact_randomization_p": 0.066666667
+    },
+    {
+      "model_id": "bge-small-en-v1.5-f16",
+      "model_label": "BGE-small-en-v1.5 F16",
+      "dimensions": 384,
+      "all_pair_mean": 0.459570241,
+      "all_pair_std": 0.170149495,
+      "all_pair_min": 0.099800835,
+      "all_pair_median": 0.521299003,
+      "all_pair_max": 0.600064053,
+      "same_topic_mean": 0.143327548,
+      "same_topic_median": 0.143327548,
+      "different_topic_mean": 0.538630915,
+      "different_topic_median": 0.529089899,
+      "raw_separation_gap": 0.395303367,
+      "relative_separation_gap": 0.73390397,
+      "standardized_separation_gap": 2.323270872,
+      "pairwise_auc": 1.0,
+      "nearest_partner_correct": 4,
+      "nearest_partner_total": 4,
+      "nearest_partner_accuracy": 1.0,
+      "exact_randomization_p": 0.066666667
+    }
+  ],
+  "limitations": [
+    "Only five generated responses and ten non-independent response pairs are analyzed.",
+    "The controlled topic labels test local semantic discrimination, not universal embedding quality.",
+    "Raw cosine-distance scales differ across model families; rank and normalized separation metrics are more comparable than raw means."
+  ]
+}

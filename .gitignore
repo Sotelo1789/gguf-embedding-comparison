@@ -1,0 +1,12 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.DS_Store
+.env
+hp_books/
+dataset/
+models/
+vendor/
+*.gguf
+*.pt
+classifier-comparison/data.csv

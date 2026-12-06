@@ -1,0 +1,49 @@
+{
+  "runtime": {
+    "name": "llama.cpp",
+    "release": "b10549",
+    "download_url_macos_arm64": "https://github.com/ggml-org/llama.cpp/releases/download/b10549/llama-b10549-bin-macos-arm64.tar.gz"
+  },
+  "models": {
+    "chat": {
+      "id": "qwen3.5-0.8b-q4_k_m",
+      "repository": "unsloth/Qwen3.5-0.8B-GGUF",
+      "filename": "Qwen3.5-0.8B-Q4_K_M.gguf",
+      "download_url": "https://huggingface.co/unsloth/Qwen3.5-0.8B-GGUF/resolve/main/Qwen3.5-0.8B-Q4_K_M.gguf",
+      "sha256": "bd258782e35f7f458f8aced1adc053e6e92e89bc735ba3be89d38a06121dc517",
+      "parameters": 800000000,
+      "quantization": "Q4_K_M"
+    },
+    "embedding": [
+      {
+        "id": "embeddinggemma-300m-bf16",
+        "label": "EmbeddingGemma 300M BF16",
+        "repository": "unsloth/embeddinggemma-300m-GGUF",
+        "filename": "embeddinggemma-300M-BF16.gguf",
+        "download_url": "https://huggingface.co/unsloth/embeddinggemma-300m-GGUF/resolve/main/embeddinggemma-300M-BF16.gguf",
+        "sha256": "95a1f284251f78a1409a9c9e52dd4026c2180b13a90a5ede2a878bb8141fba08",
+        "parameters": 308000000,
+        "dimensions": 768,
+        "context_tokens": 2048,
+        "languages": "100+",
+        "precision": "BF16",
+        "input_prefix": "task: sentence similarity | query: "
+      },
+      {
+        "id": "bge-small-en-v1.5-f16",
+        "label": "BGE-small-en-v1.5 F16",
+        "repository": "unsloth/bge-small-en-v1.5-GGUF",
+        "filename": "bge-small-en-v1.5-f16.gguf",
+        "download_url": "https://huggingface.co/unsloth/bge-small-en-v1.5-GGUF/resolve/main/bge-small-en-v1.5-f16.gguf",
+        "sha256": "c5d2302edc429f679642433b9f96dd217799727a06e675abef3b40a79f5e1589",
+        "parameters": 33200000,
+        "dimensions": 384,
+        "context_tokens": 512,
+        "languages": "English",
+        "precision": "F16",
+        "input_prefix": ""
+      }
+    ]
+  }
+}
+
